@@ -1,0 +1,33 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.85000,0.13000,0.36000,1.00000",
+          "srgb:0.33000,0.22000,0.78000,1.00000"
+        ],
+        "orientation" : { "start" : { "x" : 0.2, "y" : 0 }, "stop" : { "x" : 0.8, "y" : 1 } }
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "linear-gradient" : [
+          "srgb:0.85000,0.13000,0.36000,1.00000",
+          "srgb:0.33000,0.22000,0.78000,1.00000"
+        ],
+        "orientation" : { "start" : { "x" : 0.2, "y" : 0 }, "stop" : { "x" : 0.8, "y" : 1 } }
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "layers" : [
+        { "image-name" : "arrows.png", "name" : "arrows" }
+      ],
+      "shadow" : { "kind" : "neutral", "opacity" : 0.5 },
+      "translucency" : { "enabled" : false, "value" : 0 }
+    }
+  ],
+  "supported-platforms" : { "squares" : [ "macOS" ] }
+}
